@@ -1,0 +1,122 @@
+[
+    {
+        "id":1,
+        "school_id":240321062748,
+        "label":"JSS 1 Faith",
+        "teacher":null,
+        "captain":null,
+        "info":null
+    },
+    {
+        "id":2,
+        "school_id":240321062748,
+        "label":"JSS 1 Peace",
+        "teacher":null,
+        "captain":null,
+        "info":null
+    },
+    {
+        "id":3,
+        "school_id":240321062748,
+        "label":"JSS 1 Goodness",
+        "teacher":null,
+        "captain":null,
+        "info":null
+    },
+    {
+        "id":4,
+        "school_id":240321062748,
+        "label":"JSS 1 Joy",
+        "teacher":null,
+        "captain":null,
+        "info":null
+    },
+    {
+        "id":5,
+        "school_id":240321062748,
+        "label":"JSS 1 Kindness",
+        "teacher":null,
+        "captain":null,
+        "info":null
+    },
+    {
+        "id":6,
+        "school_id":240321062748,
+        "label":"JSS 1 Gentleness",
+        "teacher":null,
+        "captain":null,
+        "info":null
+    },
+    {
+        "id":7,
+        "school_id":240321062748,
+        "label":"JSS 2 Faith",
+        "teacher":null,
+        "captain":null,
+        "info":null
+    },
+    {
+        "id":8,
+        "school_id":240321062748,
+        "label":"JSS 2 Peace",
+        "teacher":null,
+        "captain":null,
+        "info":null
+    },
+    {
+        "id":9,
+        "school_id":240321062748,
+        "label":"JSS 2 Goodness",
+        "teacher":null,
+        "captain":null,
+        "info":null
+    },
+    {
+        "id":10,
+        "school_id":240321062748,
+        "label":"JSS 2 Joy",
+        "teacher":null,
+        "captain":null,
+        "info":null
+    },
+    {
+        "id":11,
+        "school_id":240321062748,
+        "label":"JSS 2 Kindness",
+        "teacher":null,
+        "captain":null,
+        "info":null
+    },
+    {
+        "id":12,
+        "school_id":240321062748,
+        "label":"SS1 Faith",
+        "teacher":null,
+        "captain":null,
+        "info":null
+    },
+    {
+        "id":13,
+        "school_id":240321062748,
+        "label":"SS1 Peace",
+        "teacher":null,
+        "captain":null,
+        "info":null
+    },
+    {
+        "id":14,
+        "school_id":240321062748,
+        "label":"SS1 Goodness",
+        "teacher":null,
+        "captain":null,
+        "info":null
+    },
+    {
+        "id":15,
+        "school_id":240321062748,
+        "label":"SS1 Joy",
+        "teacher":null,
+        "captain":null,
+        "info":null
+    }
+]
